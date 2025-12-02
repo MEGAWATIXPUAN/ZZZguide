@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "anby-portrait",
+      "description": "Portrait of Anby Demara",
+      "imageUrl": "https://images.unsplash.com/photo-1536098561742-ca998e48cbcc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhbmltZSUyMGdpcmx8ZW58MHx8fHwxNzY0NTg3NjIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "anime girl"
+    },
+    {
+      "id": "nicole-portrait",
+      "description": "Portrait of Nicole Demara",
+      "imageUrl": "https://images.unsplash.com/photo-1581686242785-a25e16acc61f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbmltZSUyMGdpcmwlMjBwaW5rJTIwaGFpcnxlbnwwfHx8fDE3NjQ2Njg2NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "anime girl pink hair"
+    },
+    {
+      "id": "billy-portrait",
+      "description": "Portrait of Billy Kid",
+      "imageUrl": "https://images.unsplash.com/photo-1749996898643-2949553441f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjeWJvcmclMjBhbmltZSUyMGJveXxlbnwwfHx8fDE3NjQ2Njg2NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cyborg anime boy"
+    },
+    {
+      "id": "soldier11-portrait",
+      "description": "Portrait of Soldier 11",
+      "imageUrl": "https://images.unsplash.com/photo-1552622594-9a37efeec618?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhbmltZSUyMHNvbGRpZXJ8ZW58MHx8fHwxNzY0NjY4NjY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "anime soldier"
+    },
+    {
+      "id": "rina-portrait",
+      "description": "Portrait of Rina",
+      "imageUrl": "https://images.unsplash.com/photo-1663035046472-3ed2c89f2ad9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YW5pbWUlMjBtYWlkfGVufDB8fHx8MTc2NDY2ODY2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "anime maid"
+    },
+    {
+      "id": "von-lycaon-portrait",
+      "description": "Portrait of Von Lycaon",
+      "imageUrl": "https://images.unsplash.com/photo-1646274687022-630b00688baa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3b2xmJTIwYW5pbWUlMjBib3l8ZW58MHx8fHwxNzY0NjY4NjY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wolf anime boy"
+    },
+    {
+      "id": "w-engine-placeholder",
+      "description": "Placeholder for W-Engine",
+      "imageUrl": "https://images.unsplash.com/photo-1667339248766-d812f87e1e76?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZW5naW5lJTIwZ2VhcnxlbnwwfHx8fDE3NjQ2Njg2NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "engine gear"
+    },
+    {
+      "id": "disk-drive-placeholder",
+      "description": "Placeholder for Disk Drive",
+      "imageUrl": "https://images.unsplash.com/photo-1596328364619-c401184d877a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb21wdXRlciUyMGRpc2t8ZW58MHx8fHwxNzY0NjY4NjY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "computer disk"
+    },
+    {
+      "id": "user-avatar",
+      "description": "User avatar placeholder",
+      "imageUrl": "https://images.unsplash.com/photo-1568602471122-7832951cc4c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwZXJzb258ZW58MHx8fHwxNzY0NTU1MDAxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person"
+    }
+  ]
 }

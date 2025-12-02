@@ -10,8 +10,8 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        body: ['Inter', 'sans-serif'],
-        headline: ['Inter', 'sans-serif'],
+        body: ['"Space Grotesk"', 'sans-serif'],
+        headline: ['"Space Grotesk"', 'sans-serif'],
         code: ['monospace'],
       },
       colors: {
@@ -93,6 +93,16 @@ export default {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
       },
+      dropShadow: {
+        'neon-primary': '0 0 6px hsl(var(--primary) / 0.8)',
+        'neon-accent': '0 0 6px hsl(var(--accent) / 0.8)',
+      },
+      backgroundImage: {
+        'grid-white/[0.05]': 'linear-gradient(to bottom, transparent, hsl(var(--background))), linear-gradient(to right, hsl(var(--border) / 0.1) 1px, transparent 1px), linear-gradient(to bottom, hsl(var(--border) / 0.1) 1px, transparent 1px)',
+      },
+      backgroundSize: {
+        'grid-white/[0.05]': '100%, 2rem 2rem, 2rem 2rem',
+      }
     },
   },
   plugins: [require('tailwindcss-animate')],
