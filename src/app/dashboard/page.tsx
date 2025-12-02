@@ -12,7 +12,7 @@ import { characters, savedBuilds } from "@/lib/data";
 import { CharacterCard } from "@/components/characters/character-card";
 
 export default function DashboardPage() {
-  const featuredCharacters = characters.slice(0, 3);
+  const featuredCharacters = characters.slice(0, 5);
   const recentBuilds = savedBuilds.slice(0, 4);
 
   return (
@@ -30,7 +30,7 @@ export default function DashboardPage() {
             <CardTitle>Featured Characters</CardTitle>
             <CardDescription>Get started with guides for these popular agents.</CardDescription>
           </CardHeader>
-          <CardContent className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <CardContent className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
             {featuredCharacters.map((char) => (
               <CharacterCard key={char.id} character={char} />
             ))}
@@ -60,7 +60,7 @@ export default function DashboardPage() {
                                 <p className="text-sm text-muted-foreground">{char?.name}</p>
                             </div>
                             <Button variant="outline" size="sm" asChild>
-                                <Link href={`/dashboard/builds/edit/${build.id}`}>Edit</Link>
+                                <Link href={`/dashboard/builds/create?buildId=${build.id}`}>Edit</Link>
                             </Button>
                         </div>
                     )
